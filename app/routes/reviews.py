@@ -44,6 +44,6 @@ def analyze_review(review_id: int, db: Session = Depends(get_db)):
     "predicted_sentiment": result["label"],
     "confidence": result["confidence"]
 }
-    rm -rf .git
+
 
 
